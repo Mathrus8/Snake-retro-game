@@ -85,6 +85,18 @@ All progress and preferences are saved exclusively in your browser's `localStora
 
 The only external requests are optional Google Fonts (`Pixelify Sans`, `DM Sans`, `JetBrains Mono`), with clean local system font fallbacks when offline.
 
+## Deployment (GitHub Pages)
+
+This repository includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) that type-checks, builds, and deploys the game automatically on every push to `main`:
+
+1. Open your repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+
+## Quality Assurance
+
+See [QA_REPORT.md](./QA_REPORT.md) for the full code audit, automated checks, and resolved edge cases.
+
 ## License
 
 Apache-2.0
