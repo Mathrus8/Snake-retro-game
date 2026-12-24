@@ -1,0 +1,6 @@
+{
+  "name": "Snake Rétro",
+  "description": "Jeu de serpent classique aux graphismes rétro pixelisés, effets sonores 8-bit et score en temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
